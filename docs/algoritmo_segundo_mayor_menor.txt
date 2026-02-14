@@ -1,0 +1,62 @@
+Algoritmo para encontrar el Segundo Mayor y Segundo Menor
+
+INICIO
+
+// Definir el arreglo con los números
+Definir arreglo numeros = {5, 8, 2, 10, 3, 7}
+
+// Inicializar variables para encontrar el mayor y segundo mayor
+Definir mayor = -infinito
+Definir segundoMayor = -infinito
+
+// Inicializar variables para encontrar el menor y segundo menor
+Definir menor = infinito
+Definir segundoMenor = infinito
+
+// Recorrer cada número del arreglo
+Para cada numero en numeros hacer:
+
+    // Verificar si el número actual es mayor que el mayor encontrado
+    Si numero > mayor entonces
+        // Guardar el mayor actual como segundo mayor
+        segundoMayor = mayor
+        // Actualizar el mayor con el número actual
+        mayor = numero
+    Sino si numero > segundoMayor y numero != mayor entonces
+        // Actualizar solo el segundo mayor si corresponde
+        segundoMayor = numero
+    Fin si
+
+    // Verificar si el número actual es menor que el menor encontrado
+    Si numero < menor entonces
+        // Guardar el menor actual como segundo menor
+        segundoMenor = menor
+        // Actualizar el menor con el número actual
+        menor = numero
+    Sino si numero < segundoMenor y numero != menor entonces
+        // Actualizar solo el segundo menor si corresponde
+        segundoMenor = numero
+    Fin si
+
+Fin Para
+
+// Mostrar los resultados en pantalla
+Mostrar "Segundo mayor: " + segundoMayor
+Mostrar "Segundo menor: " + segundoMenor
+
+FIN
+
+
+
+----------------------------------------------------------------
+Explicación
+
+Este algoritmo funciona recorriendo el arreglo una sola vez. Durante el recorrido, se guardan los valores mayor, segundo mayor, menor y segundo menor. Cada vez que se encuentra un número nuevo, se actualizan las variables correspondientes. No es necesario ordenar el arreglo, lo que hace el algoritmo más eficiente.
+
+Complejidad
+
+Tiempo: O(n)
+Porque el arreglo se recorre una sola vez.
+
+Espacio: O(1)
+Porque solo se utilizan variables adicionales, no se crea otro arreglo.

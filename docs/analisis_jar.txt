@@ -1,0 +1,39 @@
+ANÁLISIS DEL JAR introduction-0.0.1-SNAPSHOT.jar
+
+Clases encontradas:
+
+Durante el análisis del archivo JAR utilizando el comando javap, se identificaron las siguientes clases:
+
+1. umg.edu.gt.data_structure.array.BubbleSort
+2. umg.edu.gt.data_structure.array.QuickSort
+3. umg.edu.gt.data_structure.array.MergeSortDemo
+4. umg.edu.gt.data_structure.array.SumArray
+5. umg.edu.gt.data_structure.introduction.App
+
+
+Operaciones realizadas sobre arreglos:
+
+Se identificaron las siguientes operaciones:
+
+- Recorrido de arreglos utilizando ciclos
+- Comparación de elementos
+- Intercambio de valores
+- Ordenamiento de arreglos
+- Suma de elementos del arreglo
+
+
+Algoritmos de ordenamiento identificados:
+
+1. Bubble Sort
+Este algoritmo compara elementos adyacentes y los intercambia si están en el orden incorrecto. Se repite hasta ordenar todo el arreglo.
+
+2. Quick Sort
+Este algoritmo utiliza un pivote y divide el arreglo en partes más pequeñas. Luego ordena cada parte de forma recursiva.
+
+3. Merge Sort
+Este algoritmo divide el arreglo en partes pequeñas, luego las combina nuevamente en orden.
+
+
+En Conclusión:
+
+El archivo .jar contiene implementaciones de algoritmos de ordenamiento y operaciones básicas sobre arreglos. Se pudo analizar correctamente el funcionamiento utilizando ingeniería inversa con el comando javap.
